@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فورم تسجيل الرقم القومي</title>
+  <style>
+    body { font-family: Arial, sans-serif; direction: rtl; padding: 50px; background: #f0f4f8; }
+    .container { max-width: 400px; margin: auto; background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+    input { width: 100%; padding: 10px; margin-top: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    button { width: 100%; padding: 10px; margin-top: 20px; background: #1e3a8a; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #3b82f6; }
+    #showIDs { background: #10b981; }
+    #showIDs:hover { background: #34d399; }
+    ul { margin-top: 15px; padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>تسجيل الرقم القومي</h2>
+    <form id="idForm">
+      <label>الرقم القومي *</label>
+      <input type="text" id="nationalID" required>
+      <button type="submit">تسجيل</button>
+    </form>
+    <p id="message"></p>
+    <button id="showIDs">عرض كل الأرقام المسجلة</button>
+    <ul id="idList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
